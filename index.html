@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Animação do cartão (abaixo)-->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="icon" type="img/png" href="assets/cadastroIcon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <title>Tela de Login</title>
+  </head>
+  <body>
+    <main class="container" data-aos="zoom-in">
+      <form>
+        <h1>Login</h1>
+
+        <div class="input-form">
+          <input type="email" placeholder="Username" autofocus />
+          <i class="bx bxs-user"></i>
+        </div>
+
+        <div class="input-form">
+          <input type="password" placeholder="Password" />
+          <i class="bx bxs-lock-alt"></i>
+        </div>
+
+        <div class="remember-forgot">
+          <label>
+            <input type="checkbox" />
+            Remember me
+          </label>
+          <a href="">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn-login">Login</button>
+
+        <div class="register-link">
+          <p>Don't have an account? <a href="">Register</a></p>
+        </div>
+      </form>
+    </main>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
